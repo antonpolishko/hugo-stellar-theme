@@ -1,3 +1,5 @@
+
+
 # Stellar
 
 Stellar is a simple one page site originally created by [HTML5UP](http://html5up.net/stellar). This Hugo theme is a port of theme inspired by another theme port [Highlights](https://github.com/schmanat/hugo-highlights-theme)
@@ -21,7 +23,7 @@ For more information read the official [setup guide](//gohugo.io/overview/instal
 After installing the Hugo Stellar Theme it requires a just few more steps to get your site running.
 
 ### The config file
-Take a look inside the [`exampleSite`](//github.com/antonpolishko/hugo-stellar-theme/tree/master/exampleSite) folder of this theme. You'll find a file called [`config.toml`](//github.com/schmanat/hugo-highlights-theme/tree/master/exampleSite/config.toml)
+Take a look inside the [`exampleSite`](//github.com/antonpolishko/hugo-stellar-theme/tree/master/exampleSite) folder of this theme. You'll find a file called [`config.toml`](//github.com/antonpolishko/hugo-stellar-theme/tree/master/exampleSite/config.toml)
 
 
 All icons are part of Fontawesome's icon font. Look at the website of [Fontawesome](//fortawesome.github.io/Font-Awesome/icons/) for more icons. The icons are represented by their corresponding CSS class of Fontawesome. 
